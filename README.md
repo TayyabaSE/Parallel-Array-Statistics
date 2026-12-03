@@ -5,8 +5,6 @@ Parallel Array Statistics in C++: computes sum, average, min and max of large ar
 
 # Parallel Array Statistics: Sequential, OpenMP and MPI
 
-PDC Mini Project for **CS4203 – Parallel and Distributed Computing**
-Riphah International University, Faculty of Computing
 
 **Group Members:**
 - Tayyaba Iqbal (SAP ID: 59806)
