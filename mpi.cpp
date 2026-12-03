@@ -20,8 +20,7 @@ int main(int argc, char** argv) {
 
     MPI_Bcast(&n, 1, MPI_LONG_LONG, 0, MPI_COMM_WORLD);
 
-    // Chunk sizes (remainder pehle ranks mein baant diya)
-
+    
     vector<int> counts(size), displs(size);
 
     int base = n / size, rem = n % size, off = 0;
@@ -39,7 +38,7 @@ int main(int argc, char** argv) {
 
     if (rank == 0) {
 
-        // Sirf rank 0 data banata hai
+        
 
         full.resize(n);
 
@@ -57,7 +56,7 @@ int main(int argc, char** argv) {
 
     double t1 = MPI_Wtime();
 
-    // Data workers ko scatter
+  
 
     MPI_Scatterv(
         full.data(),
@@ -90,7 +89,7 @@ int main(int argc, char** argv) {
          << " | min=" << lmn
          << " | max=" << lmx << endl;
 
-    // Partial results rank 0 par combine
+    
 
     long long gsum = 0;
 
